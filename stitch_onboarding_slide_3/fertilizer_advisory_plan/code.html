@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fertilizer Advisory Plan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between p-4">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back_ios_new</span>
+</button>
+<div class="text-center">
+<h1 class="text-lg font-bold leading-tight tracking-tight">Fertilizer Advisory</h1>
+<p class="text-xs text-primary font-medium">Maize • Field A</p>
+</div>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">share</span>
+</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Hero Recommendation Card -->
+<section class="p-4">
+<div class="bg-primary/10 dark:bg-primary/20 border border-primary/30 rounded-xl p-5 relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary fill-icon">science</span>
+<span class="text-xs font-bold uppercase tracking-wider text-primary">Recommended Fertilizer</span>
+</div>
+<h2 class="text-3xl font-bold mb-1">NPK 10-26-26</h2>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Optimized for high-yield grain development.</p>
+<div class="flex items-end justify-between">
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-500 uppercase font-semibold">Dosage</p>
+<p class="text-2xl font-bold text-primary">50 kg <span class="text-sm font-normal text-slate-500">/ acre</span></p>
+</div>
+<button class="bg-primary text-white px-5 py-2 rounded-lg font-bold text-sm shadow-lg shadow-primary/20 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_cart</span>
+                            Buy Now
+                        </button>
+</div>
+</div>
+<!-- Decorative Icon -->
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl text-primary/10 select-none">grass</span>
+</div>
+</section>
+<!-- Application Timeline -->
+<section class="px-4 py-2">
+<h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+                Application Schedule
+            </h3>
+<div class="space-y-0 relative before:absolute before:left-[19px] before:top-4 before:bottom-4 before:w-0.5 before:bg-slate-200 dark:before:bg-slate-800">
+<!-- Step 1 -->
+<div class="relative pl-12 pb-8">
+<div class="absolute left-0 top-1 w-10 h-10 bg-primary rounded-full flex items-center justify-center z-10 border-4 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-white text-sm fill-icon">check</span>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-primary">Pre-Sowing (Basal)</h4>
+<span class="text-xs bg-slate-200 dark:bg-slate-800 px-2 py-0.5 rounded-full text-slate-600 dark:text-slate-400">Completed</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-2 italic">Applied during land preparation.</p>
+<div class="flex items-center gap-4">
+<div class="text-center bg-white dark:bg-slate-800 p-2 rounded-lg min-w-[60px] border border-slate-100 dark:border-slate-700">
+<p class="text-[10px] uppercase text-slate-500">Amount</p>
+<p class="font-bold">20 kg</p>
+</div>
+<div class="text-center bg-white dark:bg-slate-800 p-2 rounded-lg min-w-[60px] border border-slate-100 dark:border-slate-700">
+<p class="text-[10px] uppercase text-slate-500">Method</p>
+<p class="font-bold">Broadcast</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative pl-12 pb-8">
+<div class="absolute left-0 top-1 w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center z-10 border-4 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-primary text-sm font-bold">pending</span>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-200 dark:border-slate-800 ring-2 ring-primary/30">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold">Vegetative Phase</h4>
+<span class="text-xs bg-primary/20 px-2 py-0.5 rounded-full text-primary font-bold">Upcoming: Oct 12</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 mb-2 italic">Support rapid leaf and stem growth.</p>
+<div class="flex items-center gap-4">
+<div class="text-center bg-white dark:bg-slate-800 p-2 rounded-lg min-w-[60px] border border-slate-100 dark:border-slate-700">
+<p class="text-[10px] uppercase text-slate-500">Amount</p>
+<p class="font-bold">15 kg</p>
+</div>
+<div class="text-center bg-white dark:bg-slate-800 p-2 rounded-lg min-w-[60px] border border-slate-100 dark:border-slate-700">
+<p class="text-[10px] uppercase text-slate-500">Method</p>
+<p class="font-bold">Top Dress</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 w-10 h-10 bg-slate-200 dark:bg-slate-800 rounded-full flex items-center justify-center z-10 border-4 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-slate-400 text-sm">lock</span>
+</div>
+<div class="bg-slate-50/50 dark:bg-slate-900/20 p-4 rounded-xl border border-slate-200 dark:border-slate-800 opacity-60">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-slate-500">Flowering Phase</h4>
+<span class="text-xs bg-slate-200 dark:bg-slate-800 px-2 py-0.5 rounded-full text-slate-500">Wait 25 Days</span>
+</div>
+<p class="text-sm text-slate-500 mb-2 italic">Crucial for kernel filling.</p>
+<div class="flex items-center gap-4">
+<div class="text-center bg-white/50 dark:bg-slate-800/50 p-2 rounded-lg min-w-[60px]">
+<p class="text-[10px] uppercase text-slate-400">Amount</p>
+<p class="font-bold">15 kg</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Organic Alternatives -->
+<section class="py-6 overflow-hidden">
+<div class="flex items-center justify-between px-4 mb-4">
+<h3 class="text-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">eco</span>
+                    Organic Alternatives
+                </h3>
+<a class="text-primary text-xs font-bold uppercase tracking-tight" href="#">View All</a>
+</div>
+<div class="flex gap-4 overflow-x-auto px-4 no-scrollbar">
+<!-- Alternative 1 -->
+<div class="flex-shrink-0 w-64 bg-white dark:bg-slate-900 rounded-xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-12 h-12 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-green-600 dark:text-green-400">compost</span>
+</div>
+<div>
+<h5 class="font-bold">Enriched Compost</h5>
+<span class="text-[10px] bg-green-100 dark:bg-green-900/50 text-green-700 dark:text-green-300 px-2 py-0.5 rounded-full font-bold uppercase">Slow Release</span>
+</div>
+</div>
+<p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-3">Increases soil carbon and microbial activity. Use 2 tons per acre as basal dose.</p>
+<button class="w-full py-2 bg-slate-100 dark:bg-slate-800 rounded-lg text-xs font-bold transition-all hover:bg-primary/10 hover:text-primary">Apply Mix</button>
+</div>
+<!-- Alternative 2 -->
+<div class="flex-shrink-0 w-64 bg-white dark:bg-slate-900 rounded-xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-12 h-12 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-green-600 dark:text-green-400">psychology_alt</span>
+</div>
+<div>
+<h5 class="font-bold">Neem Cake Meal</h5>
+<span class="text-[10px] bg-yellow-100 dark:bg-yellow-900/50 text-yellow-700 dark:text-yellow-300 px-2 py-0.5 rounded-full font-bold uppercase">Pest Control</span>
+</div>
+</div>
+<p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-3">Provides nitrogen while protecting roots from soil-borne pests and nematodes.</p>
+<button class="w-full py-2 bg-slate-100 dark:bg-slate-800 rounded-lg text-xs font-bold transition-all hover:bg-primary/10 hover:text-primary">Apply Mix</button>
+</div>
+</div>
+</section>
+<!-- Safety Tips -->
+<section class="px-4 py-4">
+<h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">health_and_safety</span>
+                Safety &amp; Handling
+            </h3>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-background-light dark:bg-slate-900/80 p-4 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-amber-500 mb-2">front_hand</span>
+<p class="text-xs font-bold">Wear Gloves</p>
+<p class="text-[10px] text-slate-500 mt-1">Avoid direct skin contact with granules.</p>
+</div>
+<div class="bg-background-light dark:bg-slate-900/80 p-4 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-blue-500 mb-2">air</span>
+<p class="text-xs font-bold">Check Weather</p>
+<p class="text-[10px] text-slate-500 mt-1">Don't apply during high winds or rain.</p>
+</div>
+<div class="bg-background-light dark:bg-slate-900/80 p-4 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">water_drop</span>
+<p class="text-xs font-bold">Irrigate After</p>
+<p class="text-[10px] text-slate-500 mt-1">Water soil lightly after broadcasting.</p>
+</div>
+<div class="bg-background-light dark:bg-slate-900/80 p-4 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-red-500 mb-2">child_care</span>
+<p class="text-xs font-bold">Keep Away</p>
+<p class="text-[10px] text-slate-500 mt-1">Store bags away from kids &amp; pets.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 pb-6 pt-2 z-50">
+<div class="flex justify-around items-center max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">potted_plant</span>
+<span class="text-[10px] font-bold">Advisory</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">flare</span>
+<span class="text-[10px] font-medium">Soil Test</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Map Placeholder for dealers nearby (hidden context, can be toggled) -->
+<div class="hidden" data-location="Mumbai, India" style=""></div>
+</body></html>

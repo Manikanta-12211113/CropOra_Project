@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CropOra Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .glass-nav {
+            background: rgba(20, 30, 21, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top Header Section -->
+<header class="pt-12 px-6 pb-4 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-10">
+<div class="flex justify-between items-center">
+<div>
+<h1 class="text-2xl font-bold tracking-tight">Hello, User! 🌱</h1>
+<div class="flex items-center gap-1 mt-1 text-slate-500 dark:text-primary/70">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-sm font-medium">Salinas, California</p>
+</div>
+</div>
+<div class="size-12 rounded-full overflow-hidden border-2 border-primary/20">
+<img alt="User Profile" data-alt="Portrait of a smiling male farmer profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNULnUzJfA0NpHYCv-EupJbD3WrvE_vJtsYS2QTB8uD9B41a3SN5qrn_mQUgVFFDp0WX3tz9yZB07ZEHCQq9XyVYFJGQA9zJz7ANZSEI1hN8uxTgwxIqP1D7BBgHoXHgLBt7ImkQOGmDnB_UZO3BvbSQpF5Bkvgj_vzaWynKFhLXBFESsCBANqxN0mAE9EAJmsywuEKWHgbzdyC-xK4TLO2_0D7ddaquWGtvR6fkyn3bLfVkhAi1lMoxp3K1ZCKSRzHhldFQeawtk"/>
+</div>
+</div>
+</header>
+<main class="flex-1 px-6 pb-32">
+<!-- Featured Weather Card -->
+<section class="mt-4">
+<div class="relative overflow-hidden rounded-xl bg-primary/10 border border-primary/20 p-5">
+<div class="flex justify-between items-start relative z-10">
+<div>
+<p class="text-xs uppercase tracking-widest font-bold text-primary mb-1">Live Forecast</p>
+<h2 class="text-3xl font-bold">24°C</h2>
+<p class="text-sm text-slate-600 dark:text-slate-400">Sunny and clear • High 28°</p>
+</div>
+<div class="bg-white/10 dark:bg-primary/20 p-2 rounded-lg">
+<span class="material-symbols-outlined text-4xl text-yellow-500">wb_sunny</span>
+</div>
+</div>
+<div class="mt-6 flex gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex flex-col items-center bg-white/5 p-3 rounded-lg min-w-[60px]">
+<span class="text-xs text-slate-500 mb-1">12PM</span>
+<span class="material-symbols-outlined text-primary mb-1">sunny</span>
+<span class="text-sm font-semibold">24°</span>
+</div>
+<div class="flex flex-col items-center bg-white/5 p-3 rounded-lg min-w-[60px]">
+<span class="text-xs text-slate-500 mb-1">1PM</span>
+<span class="material-symbols-outlined text-primary mb-1">sunny</span>
+<span class="text-sm font-semibold">26°</span>
+</div>
+<div class="flex flex-col items-center bg-primary p-3 rounded-lg min-w-[60px]">
+<span class="text-xs text-white/80 mb-1">2PM</span>
+<span class="material-symbols-outlined text-white mb-1">partly_cloudy_day</span>
+<span class="text-sm font-semibold text-white">28°</span>
+</div>
+<div class="flex flex-col items-center bg-white/5 p-3 rounded-lg min-w-[60px]">
+<span class="text-xs text-slate-500 mb-1">3PM</span>
+<span class="material-symbols-outlined text-primary mb-1">cloudy</span>
+<span class="text-sm font-semibold">25°</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Agricultural Tools Grid -->
+<section class="mt-8">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-bold">Agricultural Tools</h3>
+<button class="text-primary text-sm font-semibold">See All</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Soil Analysis -->
+<a class="group bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-primary/10 p-4 rounded-xl flex flex-col gap-3 transition-all active:scale-95 shadow-sm" href="#">
+<div class="size-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-500">potted_plant</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Soil Analysis</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Check NPK &amp; pH levels</p>
+</div>
+<div class="flex justify-end mt-auto">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">arrow_forward_ios</span>
+</div>
+</a>
+<!-- Crop Recommendation -->
+<a class="group bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-primary/10 p-4 rounded-xl flex flex-col gap-3 transition-all active:scale-95 shadow-sm" href="#">
+<div class="size-10 rounded-lg bg-blue-500/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-blue-500">psychology</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Crop Suggest</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">AI plant advice</p>
+</div>
+<div class="flex justify-end mt-auto">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors text-sm">arrow_forward_ios</span>
+</div>
+</a>
+<!-- Fertilizer Advisory -->
+<a class="group bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-primary/10 p-4 rounded-xl flex flex-col gap-3 transition-all active:scale-95 shadow-sm" href="#">
+<div class="size-10 rounded-lg bg-orange-500/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-orange-500">science</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Fertilizer</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Optimal dosage info</p>
+</div>
+<div class="flex justify-end mt-auto">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors text-sm">arrow_forward_ios</span>
+</div>
+</a>
+<!-- Reports History -->
+<a class="group bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-primary/10 p-4 rounded-xl flex flex-col gap-3 transition-all active:scale-95 shadow-sm" href="#">
+<div class="size-10 rounded-lg bg-purple-500/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-purple-500">history</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Reports</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Past scan history</p>
+</div>
+<div class="flex justify-end mt-auto">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors text-sm">arrow_forward_ios</span>
+</div>
+</a>
+</div>
+</section>
+<!-- Insights Banner -->
+<section class="mt-8">
+<div class="bg-gradient-to-r from-primary to-emerald-700 rounded-xl p-5 text-white shadow-lg">
+<div class="flex justify-between items-center mb-2">
+<h4 class="font-bold">Weekly Insight</h4>
+<span class="material-symbols-outlined text-white/60">info</span>
+</div>
+<p class="text-sm text-emerald-50/90 leading-relaxed mb-4">Your soil moisture is 12% lower than last week. Consider increasing irrigation by 15 mins for the corn field.</p>
+<button class="bg-white text-primary px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider">Review Data</button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 glass-nav border-t border-slate-200/10 px-6 pb-8 pt-4 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-medium">Analyze</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-medium">Reports</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+<!-- Dynamic Blur Overlay for iOS feel -->
+<div class="fixed top-0 w-full h-12 bg-background-light dark:bg-background-dark z-30 pointer-events-none opacity-50"></div>
+</body></html>

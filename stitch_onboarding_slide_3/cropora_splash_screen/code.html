@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CropOra Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .gradient-bg {
+            background: radial-gradient(circle at center, #1a2e1c 0%, #141e15 100%);
+        }
+        .circuit-glow {
+            text-shadow: 0 0 15px rgba(47, 127, 51, 0.6);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display overflow-hidden">
+<!-- Splash Screen Container (iOS Mockup Aspect Ratio) -->
+<div class="relative flex h-screen w-full flex-col items-center justify-between gradient-bg p-8">
+<!-- Top Spacer for iOS Notch area -->
+<div class="h-12 w-full"></div>
+<!-- Central Content Area -->
+<div class="flex flex-col items-center justify-center flex-grow space-y-8">
+<!-- Brand Identity Container -->
+<div class="relative group">
+<!-- Abstract Glow behind logo -->
+<div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full scale-150"></div>
+<!-- Logo: Modern Leaf with AI Circuitry Lines -->
+<div class="relative z-10 flex items-center justify-center bg-background-dark/40 border border-primary/30 w-32 h-32 rounded-3xl backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-7xl circuit-glow" style="font-variation-settings: 'FILL' 1, 'wght' 200;">
+                        psychology_alt
+                    </span>
+<div class="absolute -top-2 -right-2">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">
+                            eco
+                        </span>
+</div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="text-center z-10">
+<h1 class="text-slate-100 text-4xl font-bold tracking-tight mb-2">CropOra</h1>
+<p class="text-primary font-medium tracking-widest uppercase text-xs">Smart Farming with AI</p>
+</div>
+</div>
+<!-- Bottom UI Section -->
+<div class="w-full max-w-xs space-y-6 pb-12 z-10">
+<!-- Loading Indicator Container -->
+<div class="flex flex-col items-center space-y-4">
+<!-- Status Message -->
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">
+                        sensors
+                    </span>
+<p class="text-slate-400 text-sm font-medium">Initializing AI Models...</p>
+</div>
+<!-- Custom Progress Bar -->
+<div class="w-full h-1.5 bg-primary/20 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-2/3 rounded-full shadow-[0_0_8px_rgba(47,127,51,0.8)]"></div>
+</div>
+</div>
+<!-- Visual Asset: Stylized Crop Rows (Small) -->
+<div class="flex justify-center opacity-30">
+<div class="grid grid-cols-5 gap-4">
+<div class="h-8 w-1 bg-primary rounded-full"></div>
+<div class="h-10 w-1 bg-primary rounded-full"></div>
+<div class="h-12 w-1 bg-primary rounded-full"></div>
+<div class="h-10 w-1 bg-primary rounded-full"></div>
+<div class="h-8 w-1 bg-primary rounded-full"></div>
+</div>
+</div>
+<!-- Footer Branding -->
+<div class="text-center">
+<p class="text-slate-500 text-[10px] uppercase tracking-[0.2em] font-semibold">
+                    Powered by AgriTech AI
+                </p>
+</div>
+</div>
+<!-- Background Image Asset (Abstract Tech/Nature Blend) -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img class="w-full h-full object-cover grayscale" data-alt="Abstract aerial view of green farm fields with digital grid patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2_8gT8V7n0P2WBtZ1222iCPfjtHLAGNLoGN1qVLCELZZMsHQ7GfUfAkOnCdJI8LqjEXW6atCK13Heh74MKIlfItTOVr8Sbm961r2uBO6PmyqfWeoyHvb7A4LaYpS_W9TkBaUK-w1Ae6_fucQyOYJzUnDs7mCTRMRrKZIXnUxNCpUdCHTDUAJ7OPk9yUC6mHnWF5AKll9i0nn7DSmR6xAFdcr_aKqchpT3ISVdyhXQL7HdETGvxbBTFGWQ5V9sC9LJ94OkzcnmI20"/>
+</div>
+<!-- Safe Area Home Indicator (iOS Style) -->
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-500/20 rounded-full"></div>
+</div>
+</body></html>

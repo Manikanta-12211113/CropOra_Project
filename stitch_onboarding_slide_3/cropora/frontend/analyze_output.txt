@@ -1,0 +1,31 @@
+﻿Analyzing frontend...                                           
+
+warning - Unused import: '../../shared/widgets.dart' - lib\features\advisory\fertilizer_advisory_screen.dart:3:8 - unused_import
+   info - The imported package 'intl' isn't a dependency of the importing package - lib\features\advisory\fertilizer_advisory_screen.dart:4:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:intl/intl.dart' - lib\features\advisory\fertilizer_advisory_screen.dart:4:8 - uri_does_not_exist
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\advisory\fertilizer_advisory_screen.dart:98:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\advisory\fertilizer_advisory_screen.dart:100:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\advisory\fertilizer_advisory_screen.dart:175:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\advisory\fertilizer_advisory_screen.dart:283:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\advisory\fertilizer_advisory_screen.dart:316:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\advisory\fertilizer_advisory_screen.dart:339:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\advisory\fertilizer_advisory_screen.dart:392:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\home_screen.dart:271:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\home_screen.dart:277:50 - deprecated_member_use
+   info - The imported package 'intl' isn't a dependency of the importing package - lib\features\reports\reports_screen.dart:6:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:intl/intl.dart' - lib\features\reports\reports_screen.dart:6:8 - uri_does_not_exist
+  error - The method 'DateFormat' isn't defined for the type 'ReportsScreen' - lib\features\reports\reports_screen.dart:43:39 - undefined_method
+   info - The private field _temperature could be 'final' - lib\features\soil\soil_input_screen.dart:63:10 - prefer_final_fields
+   info - The private field _humidity could be 'final' - lib\features\soil\soil_input_screen.dart:64:10 - prefer_final_fields
+   info - The private field _rainfall could be 'final' - lib\features\soil\soil_input_screen.dart:65:10 - prefer_final_fields
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\soil\soil_input_screen.dart:190:77 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\soil\soil_input_screen.dart:201:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\soil\soil_input_screen.dart:231:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\soil\soil_input_screen.dart:266:52 - deprecated_member_use
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\main.dart:24:11 - deprecated_member_use
+   info - 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\main.dart:25:11 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\bottom_nav.dart:21:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets.dart:84:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\shared\widgets.dart:124:31 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+

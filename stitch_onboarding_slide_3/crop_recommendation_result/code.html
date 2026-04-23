@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Crop Recommendation Result - CropOra</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2f7f33",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#141e15",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .glass-card {
+            background: rgba(47, 127, 51, 0.1);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen flex flex-col">
+<!-- Top Navigation Bar (iOS Style) -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-4 pt-12 pb-4 bg-gradient-to-b from-black/60 to-transparent">
+<button class="flex size-10 items-center justify-center rounded-full bg-black/20 backdrop-blur-md text-white">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h2 class="text-white text-lg font-semibold tracking-tight">Recommendation</h2>
+<button class="flex size-10 items-center justify-center rounded-full bg-black/20 backdrop-blur-md text-white">
+<span class="material-symbols-outlined">share</span>
+</button>
+</nav>
+<!-- Hero Image Section -->
+<div class="relative w-full h-[45vh] overflow-hidden">
+<img alt="Lush green rice paddy field at sunset" class="w-full h-full object-cover" data-alt="Lush green rice paddy field at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgHfytpohE6AylmGCVyYE5rhYHfiXfVuAErG_jBA45HKMIyBn1TljDS3obAu9JvmeBvax4_aNQyQDeyYSEa4xwbaSg3qxr_Jl3cPEuaGXSdBS-3-OY5a0IO-_15Yk3WQicCpAXhJsbjX7JIYrnePOSilgmLTU0k1jjLGowt0cjUVOP8oFRkUgtLmmRmu3ipB8DLQIRZkFsnn9H2B4CAq_EelgEEKoixij_NlMzEwqxBSyC4RFNXDhF--CiDKvwZOzViUBciJmDj-I"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent"></div>
+</div>
+<!-- Content Container -->
+<main class="flex-1 px-5 -mt-20 relative z-10 pb-32">
+<!-- Main Info Card -->
+<div class="flex flex-col gap-1 mb-8">
+<div class="flex items-end justify-between">
+<div>
+<span class="text-primary font-bold text-sm uppercase tracking-widest mb-1 block">Best Match</span>
+<h1 class="text-4xl font-bold dark:text-white">Rice</h1>
+</div>
+<div class="flex flex-col items-end">
+<div class="size-16 rounded-full border-4 border-primary/20 flex items-center justify-center relative">
+<svg class="absolute inset-0 size-full -rotate-90">
+<circle class="text-primary" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-dasharray="176" stroke-dashoffset="8" stroke-width="4"></circle>
+</svg>
+<span class="text-lg font-bold">95%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Metric Grid -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-primary/10 dark:bg-white/5 p-4 rounded-xl border border-white/5">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined text-xl">trending_up</span>
+<span class="text-xs font-semibold uppercase tracking-wider">Yield</span>
+</div>
+<p class="text-xl font-bold">4.5 Tons</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Per Acre (Expected)</p>
+</div>
+<div class="bg-primary/10 dark:bg-white/5 p-4 rounded-xl border border-white/5">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+<span class="text-xs font-semibold uppercase tracking-wider">Season</span>
+</div>
+<p class="text-xl font-bold">Kharif</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">June - October</p>
+</div>
+</div>
+<!-- Compatibility Details -->
+<section class="space-y-4">
+<h3 class="text-lg font-bold px-1">Compatibility Profile</h3>
+<!-- Water Requirement -->
+<div class="glass-card p-4 rounded-xl flex items-center gap-4">
+<div class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<p class="font-semibold">Water Requirement</p>
+<span class="text-xs bg-primary/20 text-primary px-2 py-0.5 rounded-full font-bold">HIGH</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400">1200mm - 1500mm annually</p>
+</div>
+</div>
+<!-- Soil Compatibility -->
+<div class="glass-card p-4 rounded-xl flex items-center gap-4">
+<div class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">landslide</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<p class="font-semibold">Soil Compatibility</p>
+<span class="text-xs bg-primary/20 text-primary px-2 py-0.5 rounded-full font-bold">OPTIMAL</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400">Clayey Loam (pH 6.0 - 7.0)</p>
+</div>
+</div>
+</section>
+<!-- Action Buttons -->
+<div class="mt-10 flex flex-col gap-3">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">science</span>
+                View Fertilizer Plan
+            </button>
+<button class="w-full bg-transparent border border-slate-300 dark:border-white/10 font-semibold py-4 rounded-xl flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">download</span>
+                Save Detailed Report
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-200 dark:border-white/5 px-6 pb-8 pt-3">
+<div class="flex items-center justify-between max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">eco</span>
+<span class="text-[10px] font-bold">Crops</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">smart_toy</span>
+<span class="text-[10px] font-medium">Advisory</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-medium">Reports</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</div>
+</body></html>
